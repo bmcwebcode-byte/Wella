@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1>Java Script</h1>
+    <h1>Javascript Data Types</h1>
+    <div id="datatypeR"></div>
+
+    <h1>Function</h1>
+    <button onclick="displaymsg()" id="showmsgbtn">Show Message</button>
+
+    <h2>function with parameters</h2>
+    <button onclick="addNumbers(10,3)" id="addbtn">Click to Add</button>
+    <p id="addnum"></p>
+
+    <h2>Function with Return Type</h2>
+    <button onclick="returntype()">Get Result</button>
+    <p id="returntype"></p>
+
+    <h2>Call back Function</h2>
+    <button onclick="" id="btn">click me</button>
+    <h2>Toggle -Automatically shifts from on to off and changes color etc</h2>
+    <button onclick="active()">Toggle text</button>
+    <p id="text">Toogle</p>
+
+
+    <h1>This keyword</h1>
+    <button id="keythis">Click me </button>
+
+    <h1>Map() Method</h1>
+    <p id="map"></p>
+
+    <h1>Closer function</h1>
+    <button id="Closure">CLosure Button CLick</button>
+    <h4>Asynchronous API request using fetch with promise chaining and DOM manipulation to display  data</h4>
+    <div id="data"></div>
+    
+     
+     <h1>HTML DOM Events</h1>
+<h2>The contextmenu Event</h2>
+
+<div style="border:1px solid black;text-align:center">
+<p>Right-click in this box!</p>
+<p>Context menu will show.</p>
+</div>
+<br>
+<div id="myDiv" style="border:1px solid black;text-align:center">
+<p>Right-click in this box!</p>
+<p>Context menu is disabled.</p>
+</div>
+
+<h2>The oninput Event</h2>
+
+<p>Write something in the text field to trigger a function.</p>
+
+<input type="text" id="myInput" oninput="myFunction()">
+
+<p id="demo"></p>
+<form action="/action_page.php" method="get">
+    Name:<input type="text" onvalid="alert('You must fill out the form');"  name="fname" required>
+    <input type="submit" value="Submit">
+</form>
+<p>If you click submit, without filling out the text field,
+an alert message will occur.</p>
+
+<h2>The keyup Event</h2>
+Enter Your Name:<input type="text" id="fname" onkeyup="myfunction1()">
+    <script src="./basics.js"></script>
+
+
+
+    body{
+    font-size: 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Premium background */
+    background: linear-gradient(135deg, #2c2c2c, #4a4a4a);
+}
+
+/* Glass container */
+#container{
+    background: rgba(255, 255, 255, 0.08);
+    height:300px;
+    width:500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Glass form */
+.formdiv{
+    background: rgba(255, 255, 255, 0.05);
+    height:200px;
+    width:200px;
+    padding:8px;
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+
+    transition: all 0.4s ease;
+}
+
+/* Hidden animation */
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+}
+
+#myForm{
+  transition: all 0.4s ease;
+}
+
+
+#displaybtn {
+  padding: 12px 25px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+
+  background: linear-gradient(to right, gray 50%, #00df82 50%);
+  background-size: 200% 100%;
+  background-position: left;
+
+  transition: all 0.4s ease;
+}
+
+/* Slide animation LEFT → RIGHT */
+#displaybtn.active {
+  background-position: right;
+  color: black;
+}
+
+/* Hover glow */
+#displaybtn:hover {
+  box-shadow: 0 0 15px rgba(0, 223, 130, 0.6);
+  transform: scale(1.05);
+}
+
+/* Input styling */
+input {
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Submit button */
+input{
+  background: #00df82;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0,223,130,0.6);
+}
+
+
+
+</body> 
+</html>
